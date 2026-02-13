@@ -1,0 +1,1 @@
+napisi programmu na 20 knopok s nadpisiami komand, eto budut klassy(1A 1B 1C 1D 1E toge samoje i u 2 3 4 kursa) srednej skoly, oni ucastvujut v turnire na vybyvanije jesli na nazal na knopku s komandoj to ona prochodit v dalshij etap i pereshodit v druguju knopku blize k pobede, napisi na windows form 
